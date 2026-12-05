@@ -1,0 +1,3 @@
+Dec  3 10:05:00 ubuntu-srv systemd[1]: Started Daily apt download activities.
+Dec  3 10:25:14 ubuntu-srv useradd[1190]: new user: name=backdoor_admin, UID=1005, GID=1005, home=/home/backdoor_admin
+Dec  3 10:27:02 ubuntu-srv audit[1202]: modified /etc/ssh/sshd_config by uid=1005
