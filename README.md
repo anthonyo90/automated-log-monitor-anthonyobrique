@@ -1,6 +1,6 @@
 # Automated Log Monitoring and Alerting System
 
-A modular Python security tool built for **CYB 333** that ingests system and authentication logs, detects suspicious activity patterns, generates structured security reports, and dispatches alerts.
+A modular Python security tool that ingests system and authentication logs, detects suspicious activity patterns, generates structured security reports, and dispatches alerts.
 
 ## Project Structure
 
